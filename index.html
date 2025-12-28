@@ -1,44 +1,389 @@
-<section id="process" class="py-24 relative">
-    <div class="max-w-7xl mx-auto px-6">
-        <div class="mb-16 text-center reveal">
-            <h2 class="text-3xl md:text-5xl font-bold mb-4">How We <span class="text-gradient">Work</span></h2>
-            <p class="text-gray-400">From concept to conversion, we handle everything.</p>
-        </div>
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Visuals | Digital Marketing Agency Ahmedabad</title>
+    <meta name="description" content="Best Social Media Marketing and SEO Agency in Maninagar, Ahmedabad. We grow brands with content and code.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-        <div class="relative grid md:grid-cols-4 gap-8">
-            <div class="hidden md:block absolute top-12 left-0 w-full h-0.5 bg-gradient-to-r from-primary/0 via-primary/50 to-primary/0"></div>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Space Grotesk', 'sans-serif'] },
+                    colors: {
+                        dark: '#030712',
+                        card: '#111827',
+                        primary: '#7c3aed', /* Violet */
+                        accent: '#22d3ee', /* Cyan */
+                    },
+                    animation: {
+                        'blob': 'blob 7s infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'marquee': 'marquee 25s linear infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        marquee: {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-50%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
 
-            <div class="relative text-center reveal delay-100 group">
-                <div class="w-24 h-24 mx-auto glass rounded-full flex items-center justify-center text-3xl text-white mb-6 border-2 border-primary/30 group-hover:border-accent transition shadow-[0_0_20px_rgba(124,58,237,0.3)] bg-dark z-10 relative">
-                    <i class="fa-solid fa-magnifying-glass-chart"></i>
-                </div>
-                <h3 class="text-xl font-bold text-white mb-2">1. Audit</h3>
-                <p class="text-sm text-gray-400">We analyze your current social media and find the gaps.</p>
-            </div>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #030712; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #7c3aed; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .text-gradient { background: linear-gradient(to right, #22d3ee, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .glass { background: rgba(17, 24, 39, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.05); }
+    </style>
+</head>
+<body class="bg-dark text-white font-sans antialiased overflow-x-hidden selection:bg-accent selection:text-black">
 
-            <div class="relative text-center reveal delay-200 group">
-                <div class="w-24 h-24 mx-auto glass rounded-full flex items-center justify-center text-3xl text-white mb-6 border-2 border-primary/30 group-hover:border-accent transition shadow-[0_0_20px_rgba(124,58,237,0.3)] bg-dark z-10 relative">
-                    <i class="fa-solid fa-chess-knight"></i>
-                </div>
-                <h3 class="text-xl font-bold text-white mb-2">2. Strategy</h3>
-                <p class="text-sm text-gray-400">We build a content calendar & SEO plan tailored for Maninagar audience.</p>
-            </div>
-
-            <div class="relative text-center reveal delay-300 group">
-                <div class="w-24 h-24 mx-auto glass rounded-full flex items-center justify-center text-3xl text-white mb-6 border-2 border-primary/30 group-hover:border-accent transition shadow-[0_0_20px_rgba(124,58,237,0.3)] bg-dark z-10 relative">
-                    <i class="fa-solid fa-pen-nib"></i>
-                </div>
-                <h3 class="text-xl font-bold text-white mb-2">3. Creation</h3>
-                <p class="text-sm text-gray-400">Photography, Video Editing, and Graphic Design happen here.</p>
-            </div>
-
-            <div class="relative text-center reveal delay-400 group">
-                <div class="w-24 h-24 mx-auto glass rounded-full flex items-center justify-center text-3xl text-white mb-6 border-2 border-primary/30 group-hover:border-accent transition shadow-[0_0_20px_rgba(124,58,237,0.3)] bg-dark z-10 relative">
-                    <i class="fa-solid fa-rocket"></i>
-                </div>
-                <h3 class="text-xl font-bold text-white mb-2">4. Growth</h3>
-                <p class="text-sm text-gray-400">We publish, run ads, and watch your numbers go up.</p>
-            </div>
-        </div>
+    <div class="fixed inset-0 pointer-events-none overflow-hidden -z-10">
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-primary/20 rounded-full mix-blend-screen filter blur-3xl opacity-30 animate-blob"></div>
+        <div class="absolute top-0 right-1/4 w-96 h-96 bg-accent/20 rounded-full mix-blend-screen filter blur-3xl opacity-30 animate-blob animation-delay-2000"></div>
+        <div class="absolute -bottom-32 left-1/3 w-96 h-96 bg-purple-500/20 rounded-full mix-blend-screen filter blur-3xl opacity-30 animate-blob animation-delay-4000"></div>
     </div>
-</section>
+
+    <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center glass rounded-b-2xl mt-0 md:mt-4 mx-0 md:mx-4">
+            <a href="#" class="text-2xl font-bold tracking-tighter">PRIME<span class="text-accent">VISUALS</span><span class="text-primary">.</span></a>
+            
+            <div class="hidden md:flex gap-8 text-sm font-medium text-gray-300">
+                <a href="#services" class="hover:text-white transition">Services</a>
+                <a href="#process" class="hover:text-white transition">How it Works</a>
+                <a href="#work" class="hover:text-white transition">Portfolio</a>
+                <a href="#pricing" class="hover:text-white transition">Pricing</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </div>
+
+            <a href="https://wa.me/919876543210" target="_blank" class="hidden md:block bg-white text-black px-6 py-2.5 rounded-full font-bold hover:bg-accent hover:scale-105 transition transform text-sm">
+                Let's Talk
+            </a>
+
+            <button class="md:hidden text-2xl" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden glass absolute top-20 left-4 right-4 p-6 rounded-2xl flex flex-col gap-4 text-center md:hidden border border-white/10 shadow-2xl">
+            <a href="#services" class="py-2" onclick="toggleMenu()">Services</a>
+            <a href="#work" class="py-2" onclick="toggleMenu()">Portfolio</a>
+            <a href="#pricing" class="py-2" onclick="toggleMenu()">Pricing</a>
+            <a href="#contact" class="bg-primary py-2 rounded-lg" onclick="toggleMenu()">Contact Us</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex items-center justify-center pt-20 relative">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="text-center md:text-left reveal">
+                <div class="inline-block px-4 py-1.5 rounded-full border border-white/10 bg-white/5 text-xs font-medium text-accent mb-6">
+                    <i class="fa-solid fa-bolt mr-2 text-yellow-400"></i> AI-Powered Digital Agency
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                    We Don't Just Post. <br>
+                    <span class="text-gradient">We Dominate.</span>
+                </h1>
+                <p class="text-gray-400 text-lg mb-8 max-w-lg mx-auto md:mx-0">
+                    Helping Ahmedabad's businesses crush the competition with data-driven SEO, premium content, and Google Ranking strategies.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#contact" class="bg-primary text-white px-8 py-4 rounded-full font-bold hover:bg-primary/80 transition flex items-center justify-center gap-2">
+                        Start Growing <i class="fa-solid fa-arrow-right -rotate-45"></i>
+                    </a>
+                    <a href="#work" class="border border-white/20 text-white px-8 py-4 rounded-full font-bold hover:bg-white/5 transition">
+                        View Work
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative hidden md:block reveal delay-200">
+                <div class="relative w-full aspect-square animate-float">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-primary to-accent rounded-full opacity-20 blur-2xl"></div>
+                    <div class="glass absolute inset-10 rounded-3xl flex items-center justify-center border-t border-l border-white/20 shadow-2xl z-10">
+                        <div class="text-center">
+                            <div class="text-6xl font-bold text-white mb-2">300%</div>
+                            <div class="text-sm text-gray-400 uppercase tracking-widest">Growth Rate</div>
+                        </div>
+                    </div>
+                    <div class="absolute -right-10 top-20 glass p-4 rounded-xl flex items-center gap-3 animate-float animation-delay-2000 z-20">
+                        <div class="w-10 h-10 bg-green-500/20 rounded-full flex items-center justify-center text-green-400"><i class="fa-solid fa-arrow-trend-up"></i></div>
+                        <div>
+                            <div class="text-xs text-gray-400">SEO Ranking</div>
+                            <div class="text-sm font-bold">#1 Position</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 border-y border-white/5 bg-black/40 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 mb-6 text-center">
+            <p class="text-xs text-gray-500 uppercase tracking-widest">Trusted by Maninagar's Best</p>
+        </div>
+        <div class="relative flex overflow-x-hidden group">
+            <div class="animate-marquee whitespace-nowrap flex gap-16 items-center">
+                <span class="text-2xl font-bold text-gray-700 hover:text-white transition cursor-default">SHIV CAFE</span>
+                <span class="text-2xl font-bold text-gray-700 hover:text-white transition cursor-default">ALPHA GYM</span>
+                <span class="text-2xl font-bold text-gray-700 hover:text-white transition cursor-default">URBAN CLOTHING</span>
+                <span class="text-2xl font-bold text-gray-700 hover:text-white transition cursor-default">DR. BRAND</span>
+                <span class="text-2xl font-bold text-gray-700 hover:text-white transition cursor-default">KANKARIA RESORT</span>
+                <span class="text-2xl font-bold text-gray-700 hover:text-white transition cursor-default">SHIV CAFE</span>
+                <span class="text-2xl font-bold text-gray-700 hover:text-white transition cursor-default">ALPHA GYM</span>
+                <span class="text-2xl font-bold text-gray-700 hover:text-white transition cursor-default">URBAN CLOTHING</span>
+                <span class="text-2xl font-bold text-gray-700 hover:text-white transition cursor-default">DR. BRAND</span>
+                <span class="text-2xl font-bold text-gray-700 hover:text-white transition cursor-default">KANKARIA RESORT</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Our <span class="text-gray-500">Expertise</span></h2>
+                <div class="w-20 h-1 bg-accent rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="glass p-8 rounded-3xl hover:bg-white/5 transition duration-300 group reveal md:col-span-2">
+                    <div class="flex justify-between items-start mb-8">
+                        <div class="w-14 h-14 bg-blue-500/10 rounded-2xl flex items-center justify-center text-blue-400 text-2xl group-hover:scale-110 transition">
+                            <i class="fa-solid fa-rocket"></i>
+                        </div>
+                        <a href="#contact" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-black transition -rotate-45"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Social Media Management</h3>
+                    <p class="text-gray-400">We create content that stops the scroll. From Reels to carousels, we handle everything.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl hover:bg-white/5 transition duration-300 group reveal">
+                    <div class="flex justify-between items-start mb-8">
+                        <div class="w-14 h-14 bg-green-500/10 rounded-2xl flex items-center justify-center text-green-400 text-2xl group-hover:scale-110 transition">
+                            <i class="fa-brands fa-google"></i>
+                        </div>
+                        <a href="#contact" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-black transition -rotate-45"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Google Ranking (SEO)</h3>
+                    <p class="text-gray-400">Get your business found first on Google Maps.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl hover:bg-white/5 transition duration-300 group reveal">
+                    <div class="flex justify-between items-start mb-8">
+                        <div class="w-14 h-14 bg-purple-500/10 rounded-2xl flex items-center justify-center text-purple-400 text-2xl group-hover:scale-110 transition">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <a href="#contact" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-black transition -rotate-45"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Content Creation</h3>
+                    <p class="text-gray-400">Photography, Videography & Editing.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl hover:bg-white/5 transition duration-300 group reveal md:col-span-2">
+                    <div class="flex justify-between items-start mb-8">
+                        <div class="w-14 h-14 bg-orange-500/10 rounded-2xl flex items-center justify-center text-orange-400 text-2xl group-hover:scale-110 transition">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <a href="#contact" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-black transition -rotate-45"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Web Development</h3>
+                    <p class="text-gray-400">High-performance websites that convert visitors into customers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-24 bg-black/20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold mb-16 reveal">How We <span class="text-gradient">Work</span></h2>
+            <div class="grid md:grid-cols-4 gap-8 relative">
+                <div class="hidden md:block absolute top-12 left-0 w-full h-0.5 bg-gradient-to-r from-primary/0 via-primary/50 to-primary/0"></div>
+                <div class="relative reveal delay-100"><div class="w-24 h-24 mx-auto glass rounded-full flex items-center justify-center text-3xl text-white mb-6 bg-dark z-10 relative border border-primary/30"><i class="fa-solid fa-magnifying-glass-chart"></i></div><h3 class="font-bold mb-2">1. Audit</h3><p class="text-sm text-gray-400">We analyze your brand.</p></div>
+                <div class="relative reveal delay-200"><div class="w-24 h-24 mx-auto glass rounded-full flex items-center justify-center text-3xl text-white mb-6 bg-dark z-10 relative border border-primary/30"><i class="fa-solid fa-chess-knight"></i></div><h3 class="font-bold mb-2">2. Strategy</h3><p class="text-sm text-gray-400">We build the plan.</p></div>
+                <div class="relative reveal delay-300"><div class="w-24 h-24 mx-auto glass rounded-full flex items-center justify-center text-3xl text-white mb-6 bg-dark z-10 relative border border-primary/30"><i class="fa-solid fa-pen-nib"></i></div><h3 class="font-bold mb-2">3. Create</h3><p class="text-sm text-gray-400">We shoot & edit.</p></div>
+                <div class="relative reveal delay-400"><div class="w-24 h-24 mx-auto glass rounded-full flex items-center justify-center text-3xl text-white mb-6 bg-dark z-10 relative border border-primary/30"><i class="fa-solid fa-rocket"></i></div><h3 class="font-bold mb-2">4. Growth</h3><p class="text-sm text-gray-400">We launch & scale.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-6 text-center reveal">
+            <h2 class="text-2xl font-bold mb-8">Powered by <span class="text-gradient">Modern Tech</span></h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="glass px-4 py-2 rounded-full text-sm text-gray-300"><i class="fa-brands fa-python text-blue-400 mr-2"></i>Python</span>
+                <span class="glass px-4 py-2 rounded-full text-sm text-gray-300"><i class="fa-brands fa-figma text-pink-400 mr-2"></i>Figma</span>
+                <span class="glass px-4 py-2 rounded-full text-sm text-gray-300"><i class="fa-solid fa-robot text-green-400 mr-2"></i>AI Automation</span>
+                <span class="glass px-4 py-2 rounded-full text-sm text-gray-300"><i class="fa-solid fa-video text-purple-400 mr-2"></i>Premiere Pro</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="py-24 bg-black/30">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-12 reveal">
+                <div><h2 class="text-3xl md:text-5xl font-bold mb-2">Selected <span class="text-gradient">Work</span></h2><p class="text-gray-400">Recent projects from Ahmedabad.</p></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="group relative overflow-hidden rounded-2xl h-80 reveal cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 group-hover:opacity-50">
+                    <div class="absolute inset-0 flex flex-col justify-end p-8 translate-y-full group-hover:translate-y-0 transition duration-300"><span class="text-accent text-sm font-bold uppercase">Social Media</span><h3 class="text-2xl font-bold text-white">Cafe Branding</h3></div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl h-80 reveal delay-100 cursor-pointer lg:col-span-2">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 group-hover:opacity-50">
+                    <div class="absolute inset-0 flex flex-col justify-end p-8 translate-y-full group-hover:translate-y-0 transition duration-300"><span class="text-accent text-sm font-bold uppercase">SEO</span><h3 class="text-2xl font-bold text-white">Startup Ranking</h3></div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl h-80 reveal delay-200 cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 group-hover:opacity-50">
+                    <div class="absolute inset-0 flex flex-col justify-end p-8 translate-y-full group-hover:translate-y-0 transition duration-300"><span class="text-accent text-sm font-bold uppercase">Photography</span><h3 class="text-2xl font-bold text-white">Product Shoot</h3></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 border-y border-white/5 bg-black/50">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center reveal">
+            <div><div class="text-4xl font-bold text-white mb-2">50+</div><div class="text-sm text-gray-500 uppercase tracking-widest">Clients</div></div>
+            <div><div class="text-4xl font-bold text-white mb-2">10k+</div><div class="text-sm text-gray-500 uppercase tracking-widest">Leads</div></div>
+            <div><div class="text-4xl font-bold text-white mb-2">4.9</div><div class="text-sm text-gray-500 uppercase tracking-widest">Rating</div></div>
+            <div><div class="text-4xl font-bold text-white mb-2">24/7</div><div class="text-sm text-gray-500 uppercase tracking-widest">Support</div></div>
+        </div>
+    </section>
+
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="reveal">
+                <h2 class="text-4xl font-bold mb-6">Loved by <br><span class="text-gradient">Business Owners</span></h2>
+                <p class="text-gray-400">Real results for real businesses in Ahmedabad.</p>
+            </div>
+            <div class="glass p-8 rounded-3xl relative reveal delay-200">
+                <i class="fa-solid fa-quote-right absolute top-8 right-8 text-6xl text-white/5"></i>
+                <div class="flex items-center gap-1 text-yellow-500 mb-6"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-lg text-gray-300 leading-relaxed mb-6">"Prime Visuals totally changed our Instagram game. We went from 200 to 5000 followers in just 3 months. The Reels they make are viral quality!"</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-gradient-to-tr from-purple-500 to-pink-500 rounded-full flex items-center justify-center font-bold text-xl">R</div>
+                    <div><h4 class="font-bold text-white">Rajesh Patel</h4><p class="text-xs text-gray-500">Owner, The Cafe Maninagar</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-24 relative bg-black/20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 reveal"><h2 class="text-3xl md:text-5xl font-bold">Simple <span class="text-gradient">Pricing</span></h2><p class="text-gray-400 mt-4">No hidden fees.</p></div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass p-8 rounded-3xl border border-white/5 hover:border-white/20 transition reveal">
+                    <h3 class="text-xl font-bold text-gray-300">Starter</h3><div class="my-6"><span class="text-4xl font-bold text-white">₹15k</span><span class="text-gray-500">/mo</span></div>
+                    <ul class="space-y-4 mb-8 text-gray-400 text-sm"><li class="flex gap-3"><i class="fa-solid fa-check text-green-500"></i> 5 Posts</li><li class="flex gap-3"><i class="fa-solid fa-check text-green-500"></i> Basic Design</li></ul>
+                    <a href="#contact" class="block text-center w-full py-3 rounded-xl border border-white/20 text-white hover:bg-white/10 transition">Select</a>
+                </div>
+                <div class="glass p-8 rounded-3xl border border-primary/50 relative transform md:-translate-y-4 shadow-[0_0_30px_rgba(124,58,237,0.15)] reveal delay-100">
+                    <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">POPULAR</div>
+                    <h3 class="text-xl font-bold text-white">Growth</h3><div class="my-6"><span class="text-4xl font-bold text-white">₹30k</span><span class="text-gray-500">/mo</span></div>
+                    <ul class="space-y-4 mb-8 text-gray-300 text-sm"><li class="flex gap-3"><i class="fa-solid fa-check text-accent"></i> 12 Posts + 4 Reels</li><li class="flex gap-3"><i class="fa-solid fa-check text-accent"></i> Google Local SEO</li></ul>
+                    <a href="#contact" class="block text-center w-full py-3 rounded-xl bg-primary text-white hover:bg-primary/80 transition font-bold">Select</a>
+                </div>
+                <div class="glass p-8 rounded-3xl border border-white/5 hover:border-white/20 transition reveal delay-200">
+                    <h3 class="text-xl font-bold text-gray-300">Pro</h3><div class="my-6"><span class="text-4xl font-bold text-white">₹50k+</span><span class="text-gray-500">/mo</span></div>
+                    <ul class="space-y-4 mb-8 text-gray-400 text-sm"><li class="flex gap-3"><i class="fa-solid fa-check text-green-500"></i> Daily Content</li><li class="flex gap-3"><i class="fa-solid fa-check text-green-500"></i> Full Shoots</li></ul>
+                    <a href="#contact" class="block text-center w-full py-3 rounded-xl border border-white/20 text-white hover:bg-white/10 transition">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 reveal">Common <span class="text-gray-500">Questions</span></h2>
+            <div class="space-y-4">
+                <details class="glass rounded-2xl group reveal"><summary class="flex justify-between items-center p-6 cursor-pointer list-none"><span class="font-bold text-lg">How fast will I see results?</span><span class="transition group-open:rotate-180"><i class="fa-solid fa-chevron-down text-accent"></i></span></summary><div class="px-6 pb-6 text-gray-400 text-sm">Engagement improves in month 1. SEO takes 3-4 months.</div></details>
+                <details class="glass rounded-2xl group reveal delay-100"><summary class="flex justify-between items-center p-6 cursor-pointer list-none"><span class="font-bold text-lg">Do you handle photography?</span><span class="transition group-open:rotate-180"><i class="fa-solid fa-chevron-down text-accent"></i></span></summary><div class="px-6 pb-6 text-gray-400 text-sm">Yes! We visit your location for professional shoots.</div></details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-primary/5 -z-10"></div>
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="reveal">
+                <h2 class="text-4xl md:text-6xl font-bold mb-6">Ready to <span class="text-gradient">Scale?</span></h2>
+                <p class="text-gray-400 text-xl mb-12">Let's improve your digital presence in Maninagar.</p>
+            </div>
+            <div class="glass p-8 md:p-12 rounded-3xl text-left reveal">
+                <form action="https://api.web3forms.com/submit" method="POST" class="space-y-6">
+                    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div><label class="block text-sm text-gray-400 mb-2">Name</label><input type="text" name="name" required class="w-full bg-dark border border-gray-700 rounded-xl px-4 py-3 focus:outline-none focus:border-accent text-white" placeholder="John Doe"></div>
+                        <div><label class="block text-sm text-gray-400 mb-2">Phone</label><input type="tel" name="phone" required class="w-full bg-dark border border-gray-700 rounded-xl px-4 py-3 focus:outline-none focus:border-accent text-white" placeholder="+91 98765..."></div>
+                    </div>
+                    <div><label class="block text-sm text-gray-400 mb-2">Message</label><textarea name="message" rows="4" required class="w-full bg-dark border border-gray-700 rounded-xl px-4 py-3 focus:outline-none focus:border-accent text-white" placeholder="I need help with..."></textarea></div>
+                    <button type="submit" class="w-full bg-gradient-to-r from-primary to-violet-600 text-white font-bold py-4 rounded-xl hover:opacity-90 transition transform hover:scale-[1.01] shadow-lg shadow-purple-900/50">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 text-center text-gray-500 text-sm">
+        <div class="flex justify-center gap-6 mb-6">
+            <a href="#" class="hover:text-accent transition text-xl"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="hover:text-accent transition text-xl"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" class="hover:text-accent transition text-xl"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+        <p>&copy; 2025 Prime Visuals. All rights reserved.</p>
+        <p class="mt-2 text-xs">Made with <i class="fa-solid fa-bolt text-yellow-500"></i> in Ahmedabad.</p>
+    </footer>
+
+    <a href="https://wa.me/919876543210" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg z-50 hover:scale-110 transition md:hidden">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+    </a>
+
+    <script>
+        // Navbar Blur Logic
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2', 'shadow-lg');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.add('py-4');
+                nav.classList.remove('py-2', 'shadow-lg');
+            }
+        });
+
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        // Scroll Reveal Animation
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealOnScroll = () => {
+            const windowHeight = window.innerHeight;
+            const elementVisible = 150;
+            revealElements.forEach((reveal) => {
+                const elementTop = reveal.getBoundingClientRect().top;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveal.classList.add('active');
+                }
+            });
+        };
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll(); // Trigger on load
+    </script>
+</body>
+</html>
